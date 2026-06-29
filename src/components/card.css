@@ -1,0 +1,10 @@
+.card {
+    width: 200px;
+    height: 100px;
+    background-color: green;
+    padding: 30px;
+    padding-top: 2px;
+    border: 2px solid red;
+    margin: 20px;
+    z-index: 4000000000px;
+}
